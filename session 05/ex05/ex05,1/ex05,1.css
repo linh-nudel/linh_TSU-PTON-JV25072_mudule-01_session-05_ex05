@@ -1,0 +1,9 @@
+div {
+    text-decoration: none;
+    color: azure;
+    background-color: darkgray;
+}
+div:hover {
+    color: azure;
+    background-color: dimgray;
+}

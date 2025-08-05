@@ -1,0 +1,12 @@
+div {
+    text-decoration: none;
+    background-color: dimgray;
+    color: azure;
+    padding: 5px;
+    height: 100px;
+    width: 150px;
+}
+div:hover {
+    background-color: dodgerblue;
+    color: azure;
+}

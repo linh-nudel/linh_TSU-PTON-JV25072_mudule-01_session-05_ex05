@@ -1,0 +1,10 @@
+div {
+    color: aliceblue;
+    background-color: dimgray;
+    height: 100px;
+    width: 150px;
+    padding: 5px;
+}
+div:hover {
+    border-radius: 40%;
+}

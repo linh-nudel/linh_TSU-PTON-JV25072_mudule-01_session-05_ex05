@@ -1,0 +1,10 @@
+div {
+    color: aliceblue;
+    background-color: grey;
+    height: 100px;
+    width: 150px;
+    padding: 10px;
+}
+div:hover {
+    transform: scale(2);
+}

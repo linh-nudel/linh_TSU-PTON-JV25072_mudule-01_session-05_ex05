@@ -1,0 +1,11 @@
+button {
+    text-decoration: none;
+    color: rgb(40, 40, 40);
+    background-color: #cecece;
+    padding: 20px;
+    border-radius: 5px
+}
+button:active {
+    background-color: firebrick;
+    color: aliceblue;
+}

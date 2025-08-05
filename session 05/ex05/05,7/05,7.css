@@ -1,0 +1,13 @@
+div {
+    color: aliceblue;
+    background-color: grey;
+    border-style: none;
+    height: 100px;
+    width: 150px;
+}
+div:hover {
+    
+    transform: scale(-2);
+    border-color: dodgerblue;
+    border: 5px;
+}
